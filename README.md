@@ -762,6 +762,12 @@ If you have any questions, issues, or would like to provide feedback, please fee
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
+## QuantStratum
+
+IronSBE is maintained by [QuantStratum](https://quantstratum.com/en), which builds exchange and trading software. See its [open source projects](https://quantstratum.com/en/open-source).
+
+- [Xynthex](https://xynthex.quantstratum.com): a deterministic exchange simulator whose SBE order entry and market data gateways are built with IronSBE. The protocols are described in the [Xynthex documentation](https://xynthex-docs.quantstratum.com).
+
 <!-- related-projects:start -->
 ## Related projects
 

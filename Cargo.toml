@@ -46,7 +46,7 @@ edition = "2024"
 authors = ["Joaquin Bejar <jb@taunais.com>"]
 license = "MIT"
 repository = "https://github.com/joaquinbejar/IronSBE"
-homepage = "https://github.com/joaquinbejar/IronSBE"
+homepage = "https://quantstratum.com/en/open-source"
 keywords = ["finance", "sbe", "trading", "low-latency", "binary-encoding"]
 categories = ["finance", "encoding", "network-programming"]
 
