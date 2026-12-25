@@ -86,7 +86,7 @@ tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 num-traits = "0.2"
 num-derive = "0.5"
 chrono = { version = "0.4", features = ["serde"] }
-quick-xml = "0.42"
+quick-xml = "0.43"
 proc-macro2 = "1.0"
 quote = "1.0"
 syn = { version = "3.0", features = ["full", "parsing"] }
